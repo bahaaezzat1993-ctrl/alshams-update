@@ -1,6 +1,6 @@
 {
  "app": "alshams",
- "version": "2.5.5",
- "download_url": "https://www.dropbox.com/scl/fi/mf8u0s743acb5s7ul5eti/AlShams-Setup-2.5.5.exe?rlkey=ouhapaiktk9yo0s72cbgpttr3&st=k9msfwtv&dl=1",
- "notes": "اضافة نظام الاقساط\nاصلاح سعر الصرف\nاضافة الاقسام (للعلوة)\nاضافة ميزة تصفير الفواتير اليومية (للعلوة)\nاضافة زر الحاسبة بقائمة بيع الكاشير"
+ "version": "2.7.0",
+ "download_url": "https://www.dropbox.com/scl/fi/qm9me1nyjdlyltryr8jrc/AlShams-Setup-2.7.0.exe?rlkey=y2c4gjtxu3w58g6gsmh4cjxs3&st=hpbvjk13&dl=1",
+ "notes": "اصلاح المشاكل والاخطاء المتعلقة بالكاشير\nاضافة العروض على كميات المنتجات\nاصلاح صلاحيات المستخدمين\nاصلاح طريقة العرض للكاشيرات"
 }
