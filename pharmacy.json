@@ -1,1 +1,6 @@
-{"app": "alshams-pharmacy", "version": "1.0.0", "download_url": "", "notes": "الإصدار الأول — الشمس للصيدليات"}
+{
+ "app": "alshams-pharmacy",
+ "version": "1.2.1",
+ "download_url": "https://www.dropbox.com/scl/fi/g7bdhpf2xkdvvrn4j73tj/AlShamsPharma-Setup-1.2.1.exe?rlkey=e6qqjw4b2kjxifjithvqr1pap&st=pgkhlsjs&dl=1",
+ "notes": "اصلاحات النظام\nاضافة المظهر الجديد"
+}
